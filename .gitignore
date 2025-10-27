@@ -1,0 +1,27 @@
+# Python / venv
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Lokální data / výstupy
+input/panos/*
+output/hnet/*
+output/web/*
+output/*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model weights
+models/horizonnet/*.pth
+
+# Model weights / checkpoints
+models/**/*.pth
+models/**/*.pt
+models/**/*.ckpt

@@ -1,0 +1,8 @@
+html, body { margin:0; height:100%; font-family: system-ui, sans-serif; }
+#viewer { position: absolute; top:0; right:0; bottom:0; left:320px; background:#000; }
+#sidebar { position:absolute; top:0; left:0; bottom:0; width:320px; overflow:auto; border-right:1px solid #ddd; background:#fafafa; padding:12px; }
+#floorplan { border:1px solid #ccc; margin-bottom:12px; background:#fff; }
+#sceneList { list-style:none; padding-left:0; margin:0; }
+#sceneList li { padding:6px 8px; cursor:pointer; }
+#sceneList li:hover { background:#eee; }
+.hotspot { position:absolute; width:14px; height:14px; background:red; border-radius:50%; transform: translate(-50%,-50%); }

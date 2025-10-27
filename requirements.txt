@@ -1,0 +1,8 @@
+numpy
+opencv-python
+pillow
+matplotlib
+shapely
+svgwrite
+tqdm
+jinja2
