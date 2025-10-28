@@ -227,3 +227,10 @@ def main():
     print("OK ->", OUT/'floorplan.json', f"({len(cams)} scén)")
 if __name__ == "__main__":
     main()
+    # auto-render debug náhledů
+    try:
+        import subprocess
+        subprocess.run(["python","scripts/vis_debug_rooms.py"], check=False)
+    except Exception:
+        pass
+
