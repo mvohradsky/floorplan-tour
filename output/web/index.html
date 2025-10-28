@@ -13,7 +13,27 @@
     <ul id="sceneList"></ul>
   </div>
   <div id="viewer"></div>
+<button id="rebuildButton" style="margin:10px;padding:8px 16px;background:#4CAF50;color:white;border:none;border-radius:6px;cursor:pointer;">
+  🔁 Přegenerovat projekt
+</button>
 
+<script>
+document.getElementById('rebuildButton').addEventListener('click', async () => {
+  if (!confirm("Opravdu chceš znovu přegenerovat půdorys a scénu?")) return;
+  const btn = document.getElementById('rebuildButton');
+  btn.textContent = "⏳ Probíhá generování...";
+  btn.disabled = true;
+  try {
+    const res = await fetch('/api/rebuild', { method: 'POST' });
+    const text = await res.text();
+    alert(text);
+  } catch (err) {
+    alert("Chyba při volání API: " + err);
+  }
+  btn.textContent = "🔁 Přegenerovat projekt";
+  btn.disabled = false;
+});
+</script>
   <!-- DŮLEŽITÉ: nejdřív knihovna, pak app -->
   <script src="/web/marzipano.js"></script>
   <script src="/web/app.js"></script>
